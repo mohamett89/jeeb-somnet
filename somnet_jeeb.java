@@ -1,3 +1,6 @@
+//NAME=Mohamed abdi fitah abdulle
+//ID=C1240187
+
 import java.util.Scanner;
 
 public class somnet_jeeb {
